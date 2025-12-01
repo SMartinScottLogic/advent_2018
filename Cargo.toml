@@ -18,7 +18,7 @@ regex-lite = {version = "0.1.8", default-features = false, features = ["std","st
 pathfinding = {version = "4.14.0", default-features = false}
 
 tracing = {version = "0.1", default-features = false, features = ["attributes"]}
-tracing-subscriber = {version = "0.3.20", default-features = false}
+tracing-subscriber = {version = "0.3.22", default-features = false}
 tracing-test = "0.2"
 lazy_static = "1.4"
 
