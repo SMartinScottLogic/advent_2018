@@ -27,7 +27,7 @@ strum_macros = {version = "0.27.2", default-features = false}             # Help
 array2d = "0.3"
 nom = "8.0.0"                       # A byte-oriented, zero-copy, parser combinators library
 z3 = "0.19.2"
-memoize = "0.5.1"          # Attribute macro for auto-memoizing functions with somewhat-simple signatures
+memoize = "0.6.0"          # Attribute macro for auto-memoizing functions with somewhat-simple signatures
 
 [profile.release]
 debug = true
