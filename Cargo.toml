@@ -8,7 +8,7 @@ members = [
 
 [workspace.dependencies]
 # Flexible concrete Error type built on std::error::Error
-anyhow = {version = "1.0.100", default-features = false}
+anyhow = {version = "1.0.101", default-features = false}
 # A dead simple ANSI terminal color painting library.
 yansi = {version = "1.0.0-gamma", default-features = false}
 itertools = {version = "0.14.0", default-features = false}
